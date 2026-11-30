@@ -25,7 +25,7 @@ modules:
     repos:
       files:
         - https://pkgs.tailscale.com/stable/fedora/tailscale.repo
-        - https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
+        # - https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
         # - https://parhelia512.github.io/throne.repo
         # - https://sing-box.app/sing-box.repo
       copr:
