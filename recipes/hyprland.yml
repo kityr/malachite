@@ -77,12 +77,3 @@ modules:
         - git-core
 
         - quickshell
-
-  # Declarative Hyprland Plugins built during image assembly
-  - type: hyprland-plugins
-    source: local
-    destination: /usr/lib64/hyprland/plugins
-    plugins:
-      - url: https://github.com/hyprnux/hyprglass
-      - url: https://github.com/fedsfarm/gloview
-      - url: https://github.com/yayuuu/hyprland-scroll-overview
