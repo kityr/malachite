@@ -18,8 +18,11 @@ modules:
       - source: system
         destination: / # copies files/system/* into root
 
-  # Hyprland Desktop Environment, Headers & Plugins sub-recipe
+  # Hyprland Desktop Environment sub-recipe
   - from-file: hyprland.yml
+
+  # Development headers and libraries sub-recipe
+  - from-file: devel.yml
 
   - type: dnf
     repos:
@@ -41,9 +44,6 @@ modules:
         # - bieszczaders/kernel-cachyos
     install:
       packages:
-        - gtk4-devel
-        - libadwaita-devel
-        - gtk4-layer-shell-devel
         - perf
         - vicinae
         - clash-meta
@@ -70,7 +70,6 @@ modules:
         - intel-ocloc
         - intel-compute-runtime
         - clang
-        - fontconfig-devel
         - nodejs
         - btop
         - https://github.com/hiddify/hiddify-app/releases/download/v2.5.7/Hiddify-rpm-x64.rpm
@@ -89,7 +88,6 @@ modules:
         - nnn
         - dmtcp
         - libinput-utils
-        - openssl-devel
         - thinkfan
         - lm_sensors
         - hashcat
