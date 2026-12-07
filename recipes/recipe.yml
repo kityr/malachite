@@ -41,6 +41,9 @@ modules:
         # - bieszczaders/kernel-cachyos
     install:
       packages:
+        - gtk4-devel
+        - libadwaita-devel
+        - gtk4-layer-shell-devel
         - perf
         - vicinae
         - clash-meta
