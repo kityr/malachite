@@ -44,6 +44,7 @@ modules:
         # - bieszczaders/kernel-cachyos
     install:
       packages:
+        - https://dl.google.com/linux/direct/google-chrome-stable_current_x86_64.rpm
         - xorg-x11-server-Xvfb
         - xfwm4
         - perf
