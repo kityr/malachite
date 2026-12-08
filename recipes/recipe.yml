@@ -44,6 +44,8 @@ modules:
         # - bieszczaders/kernel-cachyos
     install:
       packages:
+        - xorg-x11-server-Xvfb
+        - xfwm4
         - perf
         - vicinae
         - clash-meta
