@@ -27,6 +27,8 @@ modules:
   - type: dnf
     repos:
       files:
+        - https://raw.githubusercontent.com/rpmfusion/rpmfusion-free-release/refs/heads/master/rpmfusion-free.repo
+        - https://raw.githubusercontent.com/rpmfusion/rpmfusion-nonfree-release/refs/heads/master/rpmfusion-nonfree.repo
         - https://pkgs.tailscale.com/stable/fedora/tailscale.repo
         # - https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
         # - https://parhelia512.github.io/throne.repo
