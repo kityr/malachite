@@ -32,7 +32,7 @@ modules:
         # - https://parhelia512.github.io/throne.repo
         # - https://sing-box.app/sing-box.repo
       copr:
-        - zeno/scrcpy
+        # - zeno/scrcpy
         - scottames/ghostty
         - shdwchn10/AllTheTools
         - alternateved/keyd
